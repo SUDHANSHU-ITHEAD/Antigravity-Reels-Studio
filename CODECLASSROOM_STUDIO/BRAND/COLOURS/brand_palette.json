@@ -1,0 +1,59 @@
+{
+  "brand": "CODECLASSROOM",
+  "tagline": "LEARN BEYOND CLASSROOMS.",
+  "positioning": "A Modern Education & Skill Development Platform",
+  "colors": {
+    "deep_teal_navy": {
+      "name": "Deep Teal Navy",
+      "hex": "#142B3A",
+      "rgb": [20, 43, 58],
+      "role": "Primary background, shadow base, deep cinematic environments"
+    },
+    "muted_teal": {
+      "name": "Muted Teal",
+      "hex": "#278F88",
+      "rgb": [39, 143, 136],
+      "role": "Primary brand accent, logic flows, active highlights, code execution"
+    },
+    "champagne_gold": {
+      "name": "Champagne Gold",
+      "hex": "#D8B879",
+      "rgb": [216, 184, 121],
+      "role": "Hero accent, epiphany moments, chapter markers, emblem trim"
+    },
+    "warm_ivory": {
+      "name": "Warm Ivory",
+      "hex": "#F3F0E8",
+      "rgb": [243, 240, 232],
+      "role": "Primary typography, crisp readable text, neutral light highlights"
+    },
+    "slate_blue": {
+      "name": "Slate Blue",
+      "hex": "#607581",
+      "rgb": [96, 117, 129],
+      "role": "Secondary UI, muted captions, subtle connectors, depth layers"
+    },
+    "semantic_error": {
+      "name": "Syntax Error Coral",
+      "hex": "#E05A5A",
+      "rgb": [224, 90, 90],
+      "role": "Used sparingly ONLY for authentic error/TypeError states during debugging demos"
+    },
+    "semantic_success": {
+      "name": "Execution Mint",
+      "hex": "#3BC49C",
+      "rgb": [59, 196, 156],
+      "role": "Used sparingly ONLY for verified execution success states"
+    }
+  },
+  "typography": {
+    "display": "Montserrat ExtraBold",
+    "body": "Poppins",
+    "code": "JetBrains Mono"
+  },
+  "logos": {
+    "emblem": "BRAND/LOGO/codeclassroom_emblem.jpg",
+    "emblem_rgba": "BRAND/LOGO/codeclassroom_emblem_rgba.png",
+    "banner": "BRAND/LOGO/codeclassroom_banner.jpg"
+  }
+}

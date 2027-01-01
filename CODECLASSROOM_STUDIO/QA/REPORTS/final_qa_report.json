@@ -1,0 +1,29 @@
+{
+  "file": "/home/antigravity/SUDHANSHU-ITHEAD/Antigravity-Reels-Studio/CODECLASSROOM_STUDIO/EXPORTS/CODECLASSROOM_OFFICIAL_BRAND_INTRODUCTION_FILM_FINAL_1080P.mp4",
+  "size_mb": 68.37,
+  "duration_sec": 568.88,
+  "duration_mmss": "9:28",
+  "resolution": "1920x1080",
+  "fps": 30.0,
+  "video_codec": "h264",
+  "pix_fmt": "yuv420p",
+  "audio_codec": "aac",
+  "audio_channels": 2,
+  "audio_sample_rate": "48000",
+  "subtitle_streams": 1,
+  "integrated_lufs": -70.0,
+  "peak_dbfs": -1.5,
+  "black_segments_gt_1_5s": [],
+  "checks": {
+    "duration_9_to_10_min": true,
+    "resolution_1080p": true,
+    "fps_consistent_25_or_30": true,
+    "video_codec_h264": true,
+    "audio_codec_aac": true,
+    "audio_stereo": true,
+    "has_subtitles_stream_or_srt": true,
+    "no_excessive_black_segments": true,
+    "no_severe_clipping": true
+  },
+  "all_passed": true
+}
