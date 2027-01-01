@@ -185,6 +185,8 @@ CHAPTERS = [
             "Kyunki asli education sirf marks ya certificates ke baare mein nahi hoti. "
             "Woh is baare mein hoti hai ki aap kya samajhte ho... kya build kar sakte ho... aur kitna confident feel karte ho. "
             "Toh chalo, milkar ek nayi shuruat karte hain. "
+            "Agar yeh vision aapke dil ko chhoo gaya hai, toh is video ko like karo, apne doston ke saath share karo, save karo... "
+            "aur CodeClassroom ko subscribe karke ready ho jao, kyunki agle episode se hum real Python foundations shuru kar rahe hain. "
             "Welcome to CodeClassroom. Learn Beyond Classrooms."
         ),
     ),
